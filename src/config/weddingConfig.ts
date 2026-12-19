@@ -90,7 +90,7 @@ export const weddingConfig = {
     crossfadeMs: 800,
     nameDissolveMs: 700,
     musicVolume: 0.65,
-    nameTop: "27.8%",
+    nameTop: "25.4%",
     tapLabel: "Tap to Open",
   },
 
