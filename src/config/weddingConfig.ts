@@ -82,12 +82,7 @@ export const weddingConfig = {
     openingVideo: "/kling_20261219_VIDEO__0s_2s___S_5750_0.mp4",
     music: "/music.mp3",
     og: "/og-opening.jpg",
-    gallery: [
-      "/IMG_7875.JPG",
-      "/IMG_7877.JPG",
-      "/IMG_7878.JPG",
-      "/hero-poster.png",
-    ],
+    gallery: ["/01.jpg", "/02.jpg", "/03.jpg", "/04.jpeg", "/05.jpeg"],
   },
 
   opening: {
@@ -95,7 +90,7 @@ export const weddingConfig = {
     crossfadeMs: 800,
     nameDissolveMs: 700,
     musicVolume: 0.65,
-    nameTop: "34.5%",
+    nameTop: "27.8%",
     tapLabel: "Tap to Open",
   },
 
@@ -104,7 +99,7 @@ export const weddingConfig = {
     nameTop: "27.5%",
     portraitTop: "36.5%",
     portraitWidth: "68%",
-    dateBottom: "8.8%",
+    dateTop: "14.2%",
     scrollBottom: "2.8%",
   },
 

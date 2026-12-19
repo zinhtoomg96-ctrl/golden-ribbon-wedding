@@ -68,9 +68,9 @@ export function HeroScene({ language }: { language: Language }) {
         }`}
         style={{
           position: "absolute",
-          bottom: "8.8%",
+          top: "14.2%",
           left: "50%",
-          transform: "translateX(-50%)",
+          transform: "translate(-50%, -50%)",
           textShadow: "0 1px 8px rgba(255, 248, 236, 0.95)",
           whiteSpace: "nowrap",
         }}

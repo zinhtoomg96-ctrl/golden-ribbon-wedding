@@ -7,18 +7,18 @@ import { weddingConfig } from "@/config/weddingConfig";
 type Phase = "locked" | "revealing" | "open";
 
 const SPARKLES = [
-  { left: "34%", top: "33%", dx: "-18px", delay: "0ms" },
-  { left: "40%", top: "34%", dx: "-8px", delay: "40ms" },
-  { left: "46%", top: "33.5%", dx: "10px", delay: "80ms" },
-  { left: "50%", top: "34.5%", dx: "4px", delay: "20ms" },
-  { left: "54%", top: "33.8%", dx: "14px", delay: "60ms" },
-  { left: "60%", top: "34.2%", dx: "-10px", delay: "90ms" },
-  { left: "66%", top: "33.6%", dx: "16px", delay: "30ms" },
-  { left: "42%", top: "36%", dx: "-14px", delay: "50ms" },
-  { left: "58%", top: "36.2%", dx: "12px", delay: "95ms" },
-  { left: "38%", top: "35%", dx: "-20px", delay: "15ms" },
-  { left: "62%", top: "35.4%", dx: "18px", delay: "70ms" },
-  { left: "50%", top: "32.8%", dx: "2px", delay: "110ms" },
+  { left: "34%", top: "26.4%", dx: "-18px", delay: "0ms" },
+  { left: "40%", top: "27.4%", dx: "-8px", delay: "40ms" },
+  { left: "46%", top: "26.9%", dx: "10px", delay: "80ms" },
+  { left: "50%", top: "27.8%", dx: "4px", delay: "20ms" },
+  { left: "54%", top: "27.2%", dx: "14px", delay: "60ms" },
+  { left: "60%", top: "27.6%", dx: "-10px", delay: "90ms" },
+  { left: "66%", top: "27.0%", dx: "16px", delay: "30ms" },
+  { left: "42%", top: "29.3%", dx: "-14px", delay: "50ms" },
+  { left: "58%", top: "29.5%", dx: "12px", delay: "95ms" },
+  { left: "38%", top: "28.3%", dx: "-20px", delay: "15ms" },
+  { left: "62%", top: "28.7%", dx: "18px", delay: "70ms" },
+  { left: "50%", top: "26.1%", dx: "2px", delay: "110ms" },
 ] as const;
 
 function silenceVideo(video: HTMLVideoElement | null) {
@@ -227,7 +227,7 @@ export function OpeningGate({
             className="pointer-events-none m-0 leading-none"
             style={{
               position: "absolute",
-              top: "34.5%",
+              top: "27.8%",
               left: "50%",
               transform: namesFading
                 ? "translate(-50%, calc(-50% - 16px))"

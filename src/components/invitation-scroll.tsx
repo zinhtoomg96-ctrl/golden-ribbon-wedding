@@ -382,13 +382,13 @@ export function InvitationScroll({
                   <motion.p
                     className="countdown-figure font-playfair font-semibold"
                     style={{ fontSize: "clamp(22px, 6.4vw, 30px)", fontWeight: 700 }}
-                    initial={reduce ? false : { opacity: 0, y: 22 }}
+                    initial={reduce ? false : { opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, amount: 0.45 }}
                     transition={
                       reduce
                         ? { duration: 0 }
-                        : { duration: 0.85, ease: [0.22, 1, 0.36, 1], delay: index * 0.1 }
+                        : { duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: index * 0.1 }
                     }
                   >
                     {parts ? String(parts[index]).padStart(2, "0") : "00"}
@@ -404,8 +404,8 @@ export function InvitationScroll({
           className="relative mx-auto w-full overflow-x-hidden bg-[#FAF4EA] px-3 py-8"
           style={{
             backgroundImage: "url(/RSVP.jpeg)",
-            backgroundRepeat: "repeat-y",
-            backgroundSize: "100% auto",
+            backgroundRepeat: "no-repeat",
+            backgroundSize: "100% 100%",
             backgroundPosition: "top center",
           }}
         >
