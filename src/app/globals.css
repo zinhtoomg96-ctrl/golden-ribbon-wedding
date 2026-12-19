@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf4ea;
+  --foreground: #5c4328;
+  --ivory: #f7efe2;
+  --gold: #8b693c;
+  --gold-deep: #7a5528;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-playfair: var(--font-playfair-family), "Playfair Display", Georgia, serif;
+  --font-script: var(--font-great-vibes-family), var(--font-alex-brush-family),
+    "Great Vibes", "Alex Brush", cursive;
+  --font-mincho: var(--font-mincho-family), "Hiragino Mincho ProN", serif;
+  --font-padauk: var(--font-padauk-family), var(--font-noto-myanmar-family),
+    "Noto Sans Myanmar", "Padauk", sans-serif;
+}
+
+html,
+body {
+  background: #faf4ea;
+  color: var(--foreground);
+  font-family: var(--font-playfair-family), "Playfair Display", Georgia, serif;
+}
+
+.font-script {
+  font-family: var(--font-great-vibes-family), var(--font-alex-brush-family),
+    "Great Vibes", "Alex Brush", cursive;
+}
+
+.font-playfair {
+  font-family: var(--font-playfair-family), "Playfair Display", Georgia, serif;
+}
+
+.font-padauk {
+  font-family: var(--font-padauk-family), var(--font-noto-myanmar-family),
+    "Noto Sans Myanmar", "Padauk", sans-serif;
+  line-height: 1.85;
+}
+
+.font-mincho {
+  font-family: var(--font-mincho-family), "Hiragino Mincho ProN", serif;
+  line-height: 1.7;
+}
+
+.ribbon-field {
+  width: 100%;
+  border: 1px solid rgba(139, 105, 60, 0.38);
+  border-radius: 0.75rem;
+  background: rgba(255, 250, 242, 0.78);
+  padding: 0.7rem 0.85rem;
+  color: #5c4328;
+  outline: none;
+}
+
+.ribbon-field:focus {
+  border-color: #8b693c;
+  box-shadow: 0 0 0 3px rgba(196, 163, 106, 0.22);
+}
+
+.ribbon-choice {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid rgba(139, 105, 60, 0.32);
+  border-radius: 0.75rem;
+  background: rgba(255, 250, 242, 0.78);
+  padding: 0.5rem 0.6rem;
+  color: #5c4328;
+  cursor: pointer;
+}
+
+.ribbon-choice:has(input:checked) {
+  border-color: #8b693c;
+  background: rgba(247, 232, 196, 0.92);
+}
+
+.gold-button {
+  border-radius: 999px;
+  border: 1px solid rgba(196, 163, 106, 0.9);
+  background: linear-gradient(180deg, #e4c98a, #c4a15a 48%, #a7843f);
+  padding: 0.78rem 1.2rem;
+  color: #4a3218;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+  box-shadow: 0 10px 22px rgba(139, 105, 60, 0.22);
+}
+
+.lang-pill {
+  display: inline-flex;
+  gap: 0.2rem;
+  padding: 0.2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(139, 105, 60, 0.28);
+  background: rgba(255, 248, 238, 0.92);
+}
+
+.lang-pill button {
+  border-radius: 999px;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.75rem;
+  color: #5c4328;
+}
+
+.lang-pill button[aria-pressed="true"] {
+  background: rgba(196, 163, 106, 0.32);
+  font-weight: 600;
+}
+
+.mute-button {
+  display: grid;
+  height: 2.5rem;
+  width: 2.5rem;
+  flex: none;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(196, 163, 106, 0.9);
+  background: rgba(255, 248, 238, 0.94);
+  color: #8b693c;
+  box-shadow: 0 10px 24px rgba(92, 67, 40, 0.14);
+}
+
+.envelope-video::-webkit-media-controls,
+.envelope-video::-webkit-media-controls-start-playback-button,
+.envelope-video::-webkit-media-controls-panel {
+  display: none !important;
+  opacity: 0;
+}
+
+.countdown-figure {
+  margin: 0;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  color: #7a5528;
+}
+
+.section-feather {
+  pointer-events: none;
+  position: absolute;
+  inset-inline: 0;
+  z-index: 20;
+  height: 4.5rem;
+}
+
+.section-feather-top {
+  top: 0;
+  background: linear-gradient(
+    to bottom,
+    #faf4ea 0%,
+    rgba(250, 244, 234, 0.72) 42%,
+    rgba(250, 244, 234, 0) 100%
+  );
+}
+
+.section-feather-bottom {
+  bottom: 0;
+  background: linear-gradient(
+    to top,
+    #faf4ea 0%,
+    rgba(250, 244, 234, 0.72) 42%,
+    rgba(250, 244, 234, 0) 100%
+  );
+}
+
+.gold-sparkle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: radial-gradient(circle, #fff8ee 0%, #f0d48a 46%, rgba(196, 163, 106, 0) 72%);
+  box-shadow: 0 0 8px rgba(240, 212, 138, 0.95);
+  animation: sparkle-float 700ms ease-out forwards;
+}
+
+@keyframes sparkle-float {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.4);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--dx, 12px)), calc(-50% - 32px)) scale(1.2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gold-sparkle {
+    animation: none;
+  }
+}
